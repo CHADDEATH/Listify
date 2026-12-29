@@ -1,0 +1,18 @@
+# Signing keys & secrets (NEVER commit to public repo!)
+*.jks
+*.keystore
+.keystore_pass
+keystore.properties
+
+# Local Android Studio / Gradle files
+local.properties
+.gradle/
+.idea/
+*.iml
+**/Listify/build/
+**/Listify/app/build/
+**/Build/Debug/
+*.hprof
+captures/
+.DS_Store
+Thumbs.db

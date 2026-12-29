@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="listify_bg_dark">#09090D</color>
+    <color name="listify_surface_dark">#13131A</color>
+    <color name="listify_accent">#1ED798</color>
+    <color name="ic_launcher_background">#0C0D12</color>
+</resources>

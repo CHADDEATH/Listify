@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Listify</string>
+    <string name="app_tagline">Your Music. Your Library. Your Rules.</string>
+    <string name="notification_channel_playback">Music Playback</string>
+    <string name="notification_channel_playback_desc">Controls for currently playing music</string>
+    <string name="notification_channel_scan">Library Scan</string>
+    <string name="notification_channel_scan_desc">Progress when scanning music folders</string>
+</resources>

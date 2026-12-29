@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle glowing radial backdrop ring -->
+    <path
+        android:fillColor="#162824"
+        android:pathData="M54,18a36,36 0 1,0 0,72a36,36 0 1,0 0,-72z" />
+    <!-- Stylized Listify emblem: sleek L-shaped acoustic bars + play pulse -->
+    <!-- Vertical playlist/waveform bars on left -->
+    <path
+        android:fillColor="#1ED798"
+        android:pathData="M34,34 L41,34 Q43,34 43,36 L43,72 Q43,74 41,74 L34,74 Q32,74 32,72 L32,36 Q32,34 34,34 Z" />
+    <!-- Bottom horizontal L bar forming the "L" -->
+    <path
+        android:fillColor="#1ED798"
+        android:pathData="M34,64 L74,64 Q76,64 76,66 L76,72 Q76,74 74,74 L34,74 Q32,74 32,72 L32,66 Q32,64 34,64 Z" />
+    <!-- Middle harmonic accent bar -->
+    <path
+        android:fillColor="#6AF0C3"
+        android:pathData="M51,42 L58,42 Q60,42 60,44 L60,57 Q60,59 58,59 L51,59 Q49,59 49,57 L49,44 Q49,42 51,42 Z" />
+    <!-- Upper peak dot / crisp play chevron -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65,33 L76,40 Q78,41.2 76,42.5 L65,49.5 Q63,50.8 63,48.5 L63,34.5 Q63,32 65,33 Z" />
+</vector>
